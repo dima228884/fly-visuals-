@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "flyvisuals",
+  "version": "${version}",
+  "name": "Fly Visuals",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.flyvisuals.client.FlyVisualsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
